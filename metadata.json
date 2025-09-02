@@ -1,0 +1,5 @@
+{
+  "name": "AI Schedule Maker",
+  "description": "An intelligent weekly schedule generator. Input your tasks and priorities, and let AI create a balanced and optimized schedule for your week.",
+  "requestFramePermissions": []
+}
